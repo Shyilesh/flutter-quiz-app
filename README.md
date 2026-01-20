@@ -1,16 +1,32 @@
-# quiz_app_intructor_code
+# Flutter Quiz App
 
-A new Flutter project.
+A simple Flutter quiz application that presents multiple-choice questions and shows the final score based on user selections.
 
-## Getting Started
+This project was built as part of a Flutter learning course to practice widget composition and basic state handling.
 
-This project is a starting point for a Flutter application.
+---
 
-A few resources to get you started if this is your first Flutter project:
+## Features
+- Multiple-choice quiz questions
+- Question-by-question navigation
+- Score calculation at the end
+- Restart quiz functionality
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+---
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## Language / Framework Used
+- Flutter (Dart)
+
+---
+
+## Key Concepts Learned
+- Widget composition using Column, Row, and Expanded
+- Handling user interactions with buttons
+- Managing state within widgets
+- Conditional rendering of widgets
+- Passing data between widgets
+
+---
+
+## Status
+Completed and working as expected.
