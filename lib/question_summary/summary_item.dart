@@ -18,9 +18,12 @@ class SummaryItem extends StatelessWidget {
       child: Row(
         crossAxisAlignment: CrossAxisAlignment.start,
         children: [
-          QuestionIdentifier(
-            isCorrectAnswer: isCorrectAnswer,
-            questionIndex: itemData['question_index'] as int,
+          Container(
+            padding: const EdgeInsets.only(top: 5),
+            child: QuestionIdentifier(
+              isCorrectAnswer: isCorrectAnswer,
+              questionIndex: itemData['question_index'] as int,
+            ),
           ),
           const SizedBox(width: 20),
           Expanded(
@@ -37,13 +40,13 @@ class SummaryItem extends StatelessWidget {
                 ),
                 const SizedBox(height: 5),
                 Text(
-                  itemData['user_answer'] as String,
+                  'User Answer: ${itemData['user_answer'] as String}',
                   style: const TextStyle(
                     color: Color.fromARGB(255, 202, 171, 252),
                   ),
                 ),
                 Text(
-                  itemData['correct_answer'] as String,
+                  'Correct Answer: ${itemData['correct_answer'] as String}',
                   style: const TextStyle(
                     color: Color.fromARGB(255, 181, 254, 246),
                   ),
